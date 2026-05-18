@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GPA & CGPA Calculator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>GPA & CGPA Calculator</h1>
+
+        <div id="subjects">
+
+            <div class="subject">
+
+                <input type="text" placeholder="Subject Name">
+
+                <input type="number" placeholder="Credit Hours">
+
+                <select>
+                    <option value="4">A</option>
+                    <option value="3.666">A-</option>
+                    <option value="3.333">B+</option>
+                    <option value="3">B</option>
+                    <option value="2.666">B-</option>
+                    <option value="2.333">C+</option>
+                    <option value="2">C</option>
+                    <option value="1.666">C-</option>
+                    <option value="1.333">D+</option>
+                    <option value="1">D</option>
+                    <option value="0">F</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <button onclick="addSubject()">Add Subject</button>
+
+        <button onclick="calculateGPA()">Calculate GPA</button>
+
+        <h2 id="result">GPA: 0.00</h2>
+
+        <hr>
+
+        <h2>CGPA Calculator</h2>
+
+        <input type="number" id="oldCgpa" placeholder="Current CGPA">
+
+        <input type="number" id="completedHours" placeholder="Completed Hours">
+
+        <button onclick="calculateCGPA()">Calculate CGPA</button>
+
+        <h2 id="cgpaResult">CGPA: 0.00</h2>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
